@@ -4,13 +4,9 @@ import { motion, useScroll, useTransform } from "motion/react";
 import { useRef } from "react";
 import HeroIntro from "./HeroIntro";
 import HeroName from "./HeroName";
-import dynamic from "next/dynamic";
+import CursorRevealImage from "../ui/CursorRevealHero";
+import MicroSlats from "../ui/MicroSlats";
 
-const Hero3D = dynamic(() => import("./Hero3d"), {
-  ssr: false,
-  loading: () => null,
-});
-import Hero3DHint from "./Hero3dHint";
 
 export default function Hero2() {
   const heroRef = useRef<HTMLElement>(null);
@@ -19,7 +15,6 @@ export default function Hero2() {
     offset: ["start start", "end start"],
   });
 
-  
 
   const backgroundY = useTransform(scrollYProgress, [0, 1], ["0%", "20%"]);
   const portraitY = useTransform(scrollYProgress, [0, 1], ["0%", "-10%"]);
@@ -31,15 +26,47 @@ export default function Hero2() {
       id="hero"
       aria-labelledby="hero-title"
       className="
-        relative isolate min-h-[100svh] overflow-hidden
-        bg-[#d32f2f]
-        text-neutral-950
-      "
+    relative isolate min-h-[100svh] overflow-hidden
+    bg-[#5c0000]
+    text-neutral-950
+    pb-16
+    md:pb-0
+  "
     >
+      <div className="absolute inset-0 h-full w-full">
+        <MicroSlats
+          preset="swell"
+          color="#8B0000"
+          glintColor="#FF4444"
+          backgroundColor="#080808"
+          slatWidth={10}
+          slatHeight={10}
+          gap={3}
+          roundness={0.75}
+          interactive
+          cursorStrength={1}
+          cursorSize={40}
+          swirl={0}
+          trail={1.4}
+          lean={0}
+          intro
+          scale={1.5}
+          speed={0.6}
+          direction={250}
+          chop={0.55}
+          stretch={0}
+          glint={0.45}
+          contrast={1.25}
+          perspective={0.55}
+          fog={0.55}
+          introDuration={1.5}
+          paused={false}
+        />
+      </div>
       <motion.div
         aria-hidden="true"
         style={{ y: backgroundY }}
-        className="absolute -inset-y-[20%] inset-x-0 -z-10 bg-gradient-to-br from-[#d32f2f] via-[#e53935] to-[#b71c1c] max-md:transform-none!"
+        className="absolute -inset-y-[20%] inset-x-0 -z-10 bg-gradient-to-br from-[#400202] via-[#ff1f1b] to-[#5a0808] max-md:transform-none!"
       >
         <div className="absolute top-0 right-0 h-[500px] w-[500px] rounded-full bg-white/10 blur-[120px]" />
       </motion.div>
@@ -77,20 +104,20 @@ export default function Hero2() {
         "
       />
 
+      <CursorRevealImage
+        baseImage="/heroImg.png"
+        revealImage="/heroImg2.png"
+        className="z-0"
+        radius={110}
+        baseOffsetY={8}
+      />
+
       <motion.div
         style={{ y: contentY }}
-        className="absolute inset-0 z-0 max-md:transform-none!"
+        className="pointer-events-none absolute inset-0 z-0 max-md:transform-none!"
       >
         <HeroName />
       </motion.div>
-
-      {/* <motion.div style={{ y: portraitY }} className="absolute inset-0 z-10">
-        <HeroVisual />
-      </motion.div> */}
- <Hero3DHint heroRef={heroRef} />
-      <div className="h-svh w-full md:h-screen">
-        <Hero3D />
-      </div>
 
       <motion.div
         style={{ y: contentY }}
@@ -134,8 +161,8 @@ export default function Hero2() {
           inset-x-0 bottom-0 z-[15]
           h-[35%]
           bg-gradient-to-t
-          from-[#b71c1c]
-          via-[#e53935]/80
+          from-[#000000]
+          via-[#880200ad]
           to-transparent
         "
       />

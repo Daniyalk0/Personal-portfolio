@@ -28,9 +28,9 @@ export default function SelectedWork() {
       id="work"
       className="
         scroll-mt-10
-        bg-[#f5f3ee]
+        bg-[#000000]
         px-6 py-16
-        font-sans text-[#111]
+        font-sans text-[#ffefef]
         md:px-10 md:py-24
       "
     >
@@ -39,14 +39,14 @@ export default function SelectedWork() {
         <motion.header
           ref={headerRef}
           style={{ y: headerY }}
-          className="mb-16 border-b border-black/20 pb-8 md:mb-20 max-md:transform-none!"
+          className="mb-0 border-b border-black/20 pb-0 md:mb-0 max-md:transform-none!"
         >
           <div className="mb-6 flex items-center justify-between">
-            <span className="text-[10px] font-mono uppercase tracking-[0.25em] text-black/50">
+            <span className="text-[10px] font-mono uppercase tracking-[0.25em]">
               01 / Selected Work
             </span>
 
-            <span className="hidden text-[10px] font-mono uppercase tracking-[0.2em] text-black/40 sm:block">
+            <span className="hidden text-[10px] font-mono uppercase tracking-[0.2em]  sm:block">
               Projects / 2026
             </span>
           </div>
@@ -62,13 +62,13 @@ export default function SelectedWork() {
                 text-6xl font-semibold
                 uppercase leading-[0.85]
                 tracking-[-0.06em]
-                text-[#111]
+        
                 md:text-8xl
               "
             >
               Selected
               <br />
-              <span className="text-[#e53935]">Work.</span>
+              <span className="text-red-600">Work.</span>
             </h2>
           </MaskedReveal>
 
@@ -76,7 +76,7 @@ export default function SelectedWork() {
             className="
               max-w-xl
               text-sm font-light
-              leading-relaxed text-black/55
+              leading-relaxed text-white/55
               sm:text-base
             "
             text="A collection of selected projects spanning full-stack applications, business websites, and digital experiences."
@@ -151,7 +151,7 @@ export function ProjectRow({ project }: { project: Project }) {
     border-t border-black/15
     px-2 py-10
     transition-colors duration-500
-    hover:bg-white
+    hover:bg-[#1c0000]
     lg:flex-row lg:items-center
     lg:px-6 lg:py-16
   "
@@ -170,7 +170,6 @@ export function ProjectRow({ project }: { project: Project }) {
           <span
             className="
       text-xs font-mono
-      text-black/40
       lg:hidden
     "
           >
@@ -187,7 +186,6 @@ export function ProjectRow({ project }: { project: Project }) {
         text-4xl font-semibold
         uppercase leading-none
         tracking-tighter
-        text-[#111]
         transition-transform duration-500
         lg:text-7xl
         lg:group-hover:translate-x-4
@@ -195,7 +193,7 @@ export function ProjectRow({ project }: { project: Project }) {
             >
               {project.title}
               {project.subtitle && (
-                <span className="ml-3 mb-1 inline-block align-bottom font-mono text-sm font-normal tracking-normal text-black/45 lg:text-base">
+                <span className="ml-3 mb-1 inline-block align-bottom font-mono text-sm font-normal tracking-normal  lg:text-base">
                   {project.subtitle}
                 </span>
               )}
@@ -295,7 +293,6 @@ export function ProjectRow({ project }: { project: Project }) {
           font-mono
           uppercase
           tracking-[0.12em]
-          text-black/65
           transition-colors
           group-hover/tech:text-white
           sm:text-[9px]
@@ -313,7 +310,7 @@ export function ProjectRow({ project }: { project: Project }) {
         <div
           className="
     mt-8 w-full
-    border-t border-black/15
+    border-t border-white/15
     pt-6
     lg:mt-0 lg:ml-12
     lg:w-auto lg:border-none lg:pt-0
@@ -323,7 +320,6 @@ export function ProjectRow({ project }: { project: Project }) {
             className="
       flex items-center
       justify-between
-      text-[#111]
       lg:justify-start
     "
           >

@@ -1,126 +1,52 @@
-# 🚀 Daniyal — Personal Portfolio
+# Daniyal Khan - Portfolio
 
-An art-directed, interactive developer portfolio built with **Next.js**, featuring a 3D hero, smooth motion, responsive layouts, selected projects, and an AI-powered portfolio assistant.
+![Portfolio hero section preview](./public/portfolio-banner.png)
 
-## 🌐 Live
+> Replace the image above with a screenshot of the portfolio hero section.
 
-**[daniyal-devv.vercel.app](https://daniyal-devv.vercel.app)**
+An editorial, responsive portfolio for Daniyal Khan, a full-stack developer focused on thoughtful interfaces and reliable digital products.
 
-## ✨ Features
+**Live:** [daniyal-devv.vercel.app](https://daniyal-devv.vercel.app)
 
-* **🎨 Art-directed design** — Editorial-inspired visual system focused on typography, composition, and interaction.
-* **🧊 Interactive 3D Hero** — A real-time 3D experience built with Three.js and React Three Fiber.
-* **🤖 AI Portfolio Assistant** — Visitors can ask questions about my background, projects, skills, and experience.
-* **🎬 Motion & Interactions** — Smooth page transitions, scroll-based animations, reveals, and micro-interactions.
-* **📱 Responsive** — Designed and optimized for mobile, tablet, and desktop.
-* **🗂️ Project Showcase** — Detailed presentation of selected full-stack and frontend projects.
-* **⚡ Next.js App Router** — Built with the modern Next.js architecture and React Server Components.
+## Highlights
 
----
+- Interactive, cursor-reactive hero with animated typography
+- Editorial selected-work, about, services, and contact sections
+- Responsive navigation and mobile menu
+- Smooth scrolling and motion effects
+- AI portfolio assistant with streaming Gemini responses
 
-## 🤖 AI Portfolio Assistant
+## Projects
 
-The portfolio includes an AI assistant designed specifically to answer questions about me and my work.
+- **ViralLens** - RAG-powered PDF assistant for contextual answers and page citations
+- **Tailr** - AI resume customizer tailored to job descriptions
+- **Greenova** - Full-stack sustainable e-commerce storefront
 
-The assistant uses a curated knowledge base containing information about my:
+## Tech Stack
 
-* Background
-* Skills
-* Projects
-* Experience
-* Development workflow
+**Frontend:** Next.js, React, TypeScript, Tailwind CSS, Motion  
+**Backend:** Node.js, Express.js, FastAPI  
+**Data:** PostgreSQL, Supabase, Prisma, pgvector  
+**AI:** Gemini, Groq, RAG  
+**Tools:** Three.js, OGL, Lenis, Framer Motion
 
-The knowledge is provided as context to the AI model so responses remain focused on information relevant to my portfolio rather than acting as a general-purpose chatbot.
-
----
-
-## 🛠️ Tech Stack
-
-| Category       | Technologies                      |
-| -------------- | --------------------------------- |
-| **Framework**  | Next.js 16, React                 |
-| **Language**   | TypeScript                        |
-| **Styling**    | Tailwind CSS                      |
-| **Animation**  | Motion / Framer Motion            |
-| **3D**         | Three.js, React Three Fiber, Drei |
-| **AI**         | Google Gemini / Google GenAI SDK  |
-| **Database**   | PostgreSQL                        |
-| **ORM**        | Prisma                            |
-| **Content**    | Markdown / MDX                    |
-| **Deployment** | Vercel                            |
-
----
-
-## 🚀 Getting Started
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/Daniyalk0/Personal-portfolio.git
-cd Personal-portfolio
-```
-
-### 2. Install dependencies
-
-```bash
-npm install
-```
-
-Or with pnpm:
+## Run Locally
 
 ```bash
 pnpm install
+pnpm dev
 ```
 
-### 3. Configure environment variables
+Open `http://localhost:3000`.
 
-Create a `.env.local` file in the project root:
+To enable the AI assistant, add a Gemini API key:
 
 ```env
-GEMINI_API_KEY=your_gemini_api_key_here
+GEMINI_API_KEY=your_gemini_api_key
 ```
 
-### 4. Start the development server
+## Contact
 
-```bash
-npm run dev
-```
-
-Open http://localhost:3000 in your browser.
-
----
-
-## 📁 Project Structure
-
-```text
-├── app/
-│   ├── api/
-│   │   └── chat/              # AI assistant API
-│   ├── components/            # Reusable UI components
-│   │   ├── chatbot/
-│   │   ├── sections/
-│   │   └── ui/
-│   ├── content/               # Portfolio content / knowledge base
-│   │   ├── about.md
-│   │   └── projects/
-│   ├── lib/                   # Utilities and AI logic
-│   ├── layout.tsx
-│   └── page.tsx
-├── public/
-│   ├── images/                # Portfolio images
-│   └── models/                # 3D assets
-├── package.json
-└── README.md
-```
-
----
-
-## 📬 Contact
-
-I'm open to interesting projects, collaborations, and developer opportunities.
-
-**GitHub:** [github.com/Daniyalk0](https://github.com/Daniyalk0)
-
-**LinkedIn:** [linkedin.com/in/daniyal-k-648107263](https://www.linkedin.com/in/daniyal-k-648107263/)
-
-**Email:** [getdaniyalkhan@gmail.com](mailto:getdaniyalkhan@gmail.com)
+- [GitHub](https://github.com/Daniyalk0)
+- [LinkedIn](https://www.linkedin.com/in/daniyal-k-648107263/)
+- [Email](mailto:getdaniyalkhan@gmail.com)

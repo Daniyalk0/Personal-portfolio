@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import HeroName from "./hero/HeroName";
 import { FaGithub, FaInstagram, FaLinkedin } from "react-icons/fa6";
+import MicroSlats from "./ui/MicroSlats";
 
 export default function Footer() {
 const footerRef = useRef<HTMLElement>(null);
@@ -40,11 +41,10 @@ const contentY = useTransform(
         isolate
         min-h-[100dvh]
         overflow-hidden
-        bg-[#e53935]
+        bg-[#000000]
         text-[#f9d9d8]
       "
     >
-
       <motion.div
         aria-hidden="true"
         style={{ y: backgroundY }}
@@ -58,10 +58,10 @@ const contentY = useTransform(
 
       {/* ───────────────── CONTENT ───────────────── */}
 
-    <motion.div
-  style={{ y: contentY }}
-  id="footer"
-  className="
+      <motion.div
+        style={{ y: contentY }}
+        id="footer"
+        className="
     relative
     mx-auto
     flex
@@ -76,9 +76,9 @@ const contentY = useTransform(
     lg:px-10
     max-md:transform-none!
   "
->
+      >
         {/* TOP BAR */}
-{/* 
+        {/* 
         <div className="flex items-center justify-between border-b border-black/15 pb-5">
           <span className="font-mono text-[9px] uppercase tracking-[0.25em] text-[#f9d9d8]/70">
             04 / Contact
@@ -91,10 +91,10 @@ const contentY = useTransform(
 
         {/* MAIN AREA */}
 
-      {/* MAIN AREA */}
+        {/* MAIN AREA */}
 
-<div
-  className="
+        <div
+          className="
     relative
     flex
     flex-1
@@ -105,11 +105,11 @@ const contentY = useTransform(
     sm:pb-12
     lg:pb-16
   "
->
-  {/* Bottom content row */}
+        >
+          {/* Bottom content row */}
 
-  <div
-    className="
+          <div
+            className="
       flex
       flex-col
       gap-10
@@ -117,13 +117,13 @@ const contentY = useTransform(
       lg:items-end
       lg:justify-between
     "
-  >
-    {/* CONTACT */}
+          >
+            {/* CONTACT */}
 
-    <div>
-      {/* Availability */}
+            <div>
+              {/* Availability */}
 
-      {/* <motion.div
+              {/* <motion.div
         initial={{ opacity: 0, y: 15 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
@@ -136,88 +136,87 @@ const contentY = useTransform(
           Available for projects
         </span>
       </motion.div> */}
-      
 
-      <motion.div
-        initial={{ opacity: 0, y: 45 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{
-          duration: 0.9,
-          delay: 0.1,
-          ease: [0.22, 1, 0.36, 1],
-        }}
-      >
-        <p className="mb-5 max-w-xs font-serif text-lg italic leading-tight text-[#f9d9d8]/75 sm:text-xl">
-          Have an idea, a project, or simply want to talk?
-        </p>
+              <motion.div
+                initial={{ opacity: 0, y: 45 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{
+                  duration: 0.9,
+                  delay: 0.1,
+                  ease: [0.22, 1, 0.36, 1],
+                }}
+              >
+                <p className="mb-5 max-w-xs font-serif text-lg italic leading-tight text-[#f83123] sm:text-xl">
+                  Have an idea, a project, or simply want to talk?
+                </p>
 
-    
-<motion.a
-  href="mailto:getdaniyalkhan@gmail.com"
-  initial={{ opacity: 0, y: 25 }}
-  whileInView={{ opacity: 1, y: 0 }}
-  viewport={{ once: true }}
-  animate={{
-    y: [0, -2, 0],
-  }}
-  transition={{
-    y: {
-      duration: 4,
-      repeat: Infinity,
-      ease: "easeInOut",
-    },
-    opacity: {
-      duration: 0.7,
-    },
-  }}
-  className="
+                <motion.a
+                  href="mailto:getdaniyalkhan@gmail.com"
+                  initial={{ opacity: 0, y: 25 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  animate={{
+                    y: [0, -2, 0],
+                  }}
+                  transition={{
+                    y: {
+                      duration: 4,
+                      repeat: Infinity,
+                      ease: "easeInOut",
+                    },
+                    opacity: {
+                      duration: 0.7,
+                    },
+                  }}
+                  className="
     group
     relative
     inline-flex
     items-center
     gap-4
     border-b
-    border-[#f9d9d8]/55
+    border-black
     pb-3
     text-[clamp(3rem,8vw,8rem)]
     font-semibold
     uppercase
     leading-[0.8]
     tracking-[-0.08em]
-    text-[#fef0ef]
+    text-[#ff1100]
     transition-colors
     duration-300
-    hover:text-white
+    hover:text-red-500
   "
->
-  <motion.span
-    animate={{
-      x: [0, 2, 0, -1, 0],
-    }}
-    transition={{
-      duration: 3.5,
-      repeat: Infinity,
-      ease: "easeInOut",
-    }}
-  >
-    Let's Talk
-  </motion.span>
+                >
+                  <motion.span
+                    className=""
+                    animate={{
+                      x: [0, 2, 0, -1, 0],
+                    }}
+                    transition={{
+                      duration: 3.5,
+                      repeat: Infinity,
+                      ease: "easeInOut",
+                    }}
+                  >
+                    Let's Talk
+                  </motion.span>
 
-  <motion.span
-    animate={{
-      x: [0, 4, 0],
-      y: [0, -4, 0],
-      rotate: [0, 3, 0],
-    }}
-    transition={{
-      duration: 2.8,
-      repeat: Infinity,
-      ease: "easeInOut",
-    }}
-  >
-    <ArrowUpRight
-      className="
+                  <motion.span
+                    animate={{
+                      x: [0, 4, 0],
+                      y: [0, -4, 0],
+                      rotate: [0, 3, 0],
+                    }}
+                    transition={{
+                      duration: 2.8,
+                      repeat: Infinity,
+                      ease: "easeInOut",
+                    }}
+                  >
+                    <ArrowUpRight
+                      className="
         h-[0.45em]
         w-[0.45em]
         stroke-[1.5]
@@ -226,66 +225,71 @@ const contentY = useTransform(
         group-hover:translate-x-2
         group-hover:-translate-y-2
       "
-    />
-  </motion.span>
+                    />
+                  </motion.span>
 
-  {/* subtle moving underline */}
-  <motion.span
-    aria-hidden="true"
-    className="
+                  {/* subtle moving underline */}
+                  <motion.span
+                    aria-hidden="true"
+                    className="
       pointer-events-none
       absolute
       bottom-[-1px]
       left-0
       h-px
-      bg-white
+      bg-red-600
     "
-    animate={{
-      width: ["0%", "100%", "35%", "100%"],
-      opacity: [0.2, 0.7, 0.35, 0.6],
-    }}
-    transition={{
-      duration: 5,
-      repeat: Infinity,
-      ease: "easeInOut",
-    }}
-  />
-</motion.a>
+                    animate={{
+                      width: ["0%", "100%", "35%", "100%"],
+                      opacity: [0.2, 0.7, 0.35, 0.6],
+                    }}
+                    transition={{
+                      duration: 5,
+                      repeat: Infinity,
+                      ease: "easeInOut",
+                    }}
+                  />
+                </motion.a>
+              </motion.div>
+            </div>
 
-      </motion.div>
-    </div>
+            {/* SOCIALS */}
 
-    {/* SOCIALS */}
-
-    <motion.div
-      initial={{ opacity: 0, y: 25 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true }}
-      transition={{
-        duration: 0.7,
-        delay: 0.3,
-      }}
-      className="
+            <motion.div
+              initial={{ opacity: 0, y: 25 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{
+                duration: 0.7,
+                delay: 0.3,
+              }}
+              className="
         flex
         items-center
         gap-3
         sm:gap-4
       "
-    >
-      <SocialLink href="https://github.com/Daniyalk0" label="GitHub">
-        <FaGithub />
-      </SocialLink>
+            >
+              <SocialLink href="https://github.com/Daniyalk0" label="GitHub">
+                <FaGithub />
+              </SocialLink>
 
-      <SocialLink href="https://www.linkedin.com/in/daniyal-k-648107263/?isSelfProfile=true" label="LinkedIn">
-        <FaLinkedin />
-      </SocialLink>
+              <SocialLink
+                href="https://www.linkedin.com/in/daniyal-k-648107263/?isSelfProfile=true"
+                label="LinkedIn"
+              >
+                <FaLinkedin />
+              </SocialLink>
 
-      <SocialLink href="https://www.instagram.com/daniyal.codes/" label="Instagram">
-        <FaInstagram />
-      </SocialLink>
-    </motion.div>
-  </div>
-</div>
+              <SocialLink
+                href="https://www.instagram.com/dan.codess/"
+                label="Instagram"
+              >
+                <FaInstagram />
+              </SocialLink>
+            </motion.div>
+          </div>
+        </div>
 
         {/* ───────────────── HUGE NAME ───────────────── */}
 
@@ -298,8 +302,7 @@ const contentY = useTransform(
             w-full
             overflow-hidden
           "
-        >
-        </div>
+        ></div>
 
         <HeroName />
         {/* BOTTOM INFO */}
@@ -321,11 +324,11 @@ const contentY = useTransform(
             sm:text-left
           "
         >
-          <span className="font-mono text-[8px] uppercase tracking-[0.2em] text-[#f9d9d8]/65">
+          <span className="font-mono text-[8px] uppercase tracking-[0.2em] text-red-600">
             © 2026 Daniyal
           </span>
 
-          <span className="font-serif text-[10px] italic text-[#f9d9d8]/65">
+          <span className="font-serif text-[10px] italic text-red-600">
             Designed & developed by me.
           </span>
 
@@ -336,7 +339,7 @@ const contentY = useTransform(
               text-[8px]
               uppercase
               tracking-[0.2em]
-              text-[#f9d9d8]/70
+              text-red-600
               transition-colors
               hover:text-white
             "
@@ -351,17 +354,18 @@ const contentY = useTransform(
       <div
         aria-hidden="true"
         className="
-          pointer-events-none
-          absolute
-          inset-x-0
-          bottom-0
-          -z-0
-          h-[30%]
-          bg-gradient-to-t
-          from-[#b92727]/35
-          via-[#e53935]/10
-          to-transparent
-        "
+    pointer-events-none
+    absolute
+    inset-x-0
+    top-0
+    z-10
+    h-[45%]
+    bg-gradient-to-b
+    from-[#000000]
+    via-[#66050578]
+    via-[#6b03032c]
+    to-transparent
+  "
       />
     </footer>
   );
@@ -390,12 +394,7 @@ function SocialLink({
         duration: 4.5,
         repeat: Infinity,
         ease: "easeInOut",
-        delay:
-          label === "GitHub"
-            ? 0
-            : label === "LinkedIn"
-              ? 0.8
-              : 1.6,
+        delay: label === "GitHub" ? 0 : label === "LinkedIn" ? 0.8 : 1.6,
       }}
       whileHover={{
         y: -6,
@@ -441,8 +440,8 @@ function SocialLink({
           inset-[-4px]
           rounded-full
           border
-          border-white/10
-          border-t-white/50
+          border-black
+          border-t-[#f83123] 
         "
         animate={{
           rotate: 360,
@@ -470,12 +469,7 @@ function SocialLink({
           duration: 3,
           repeat: Infinity,
           ease: "easeInOut",
-          delay:
-            label === "GitHub"
-              ? 0
-              : label === "LinkedIn"
-                ? 0.5
-                : 1,
+          delay: label === "GitHub" ? 0 : label === "LinkedIn" ? 0.5 : 1,
         }}
       >
         {children}

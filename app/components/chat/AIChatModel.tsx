@@ -102,8 +102,8 @@ export default function AIChatModal({
               border
               border-black/15
 
-              bg-[#f5f3ee]
-              text-[#111]
+              bg-[#000000]
+              text-zinc-100
 
               shadow-[12px_18px_60px_rgba(0,0,0,0.2)]
 
@@ -150,7 +150,7 @@ export default function AIChatModal({
                     justify-center
                     border
                     border-black/15
-                    bg-white/50
+                    bg-black/50
                   "
                 >
                   <Sparkles
@@ -218,7 +218,7 @@ export default function AIChatModal({
                     w-9
                     items-center
                     justify-center
-                    text-black/35
+                    text-white/35
                     transition-colors
                     hover:text-[#e53935]
                   "
@@ -243,9 +243,9 @@ export default function AIChatModal({
                     w-9
                     items-center
                     justify-center
-                    text-black/45
+                    text-white/45
                     transition-colors
-                    hover:text-black
+                    hover:text-white
                   "
                 >
                   <X size={19} strokeWidth={1.5} />
@@ -305,8 +305,8 @@ export default function AIChatModal({
                         items-center
                         justify-center
                         border
-                        border-black/10
-                        bg-white/50
+                        border-white/10
+                        bg-black/50
                       "
                     >
                       <Feather
@@ -316,11 +316,11 @@ export default function AIChatModal({
                       />
                     </motion.div>
 
-                    <p className="font-serif text-lg italic text-black/65">
+                    <p className="font-serif text-lg italic text-white/65">
                       Ask me anything.
                     </p>
 
-                    <p className="mt-1 font-mono text-[8px] uppercase tracking-[0.18em] text-black/30">
+                    <p className="mt-1 font-mono text-[8px] uppercase tracking-[0.18em] text-white/30">
                       About Daniyal, his work & projects
                     </p>
                   </div>
@@ -331,7 +331,7 @@ export default function AIChatModal({
                         Try asking
                       </span>
 
-                      <span className="h-px flex-1 bg-black/10" />
+                      <span className="h-px flex-1 bg-white/10" />
                     </div>
 
                     <div className="space-y-2">
@@ -366,8 +366,8 @@ export default function AIChatModal({
                             items-center
                             justify-between
                             border
-                            border-black/10
-                            bg-white/30
+                            border-white/10
+                            bg-black/30
                             px-4
                             py-3
                             text-left
@@ -376,7 +376,7 @@ export default function AIChatModal({
                             hover:bg-white/70
                           "
                         >
-                          <span className="font-serif text-xs italic text-black/65">
+                          <span className="font-serif text-xs italic text-white/65">
                             {suggestion.label}
                           </span>
 
@@ -431,7 +431,7 @@ export default function AIChatModal({
                           <div className="mb-2 flex items-center gap-2">
                             <span className="h-1.5 w-1.5 bg-[#e53935]" />
 
-                            <span className="font-mono text-[7px] uppercase tracking-[0.2em] text-black/30">
+                            <span className="font-mono text-[7px] uppercase tracking-[0.2em] text-white/30">
                               Daniyal's AI
                             </span>
                           </div>
@@ -445,8 +445,8 @@ export default function AIChatModal({
                             sm:p-4
                             ${
                               isUser
-                                ? "border-black/10 bg-white/45"
-                                : "border-black/10 bg-transparent"
+                                ? "border-white/10 bg-black/45"
+                                : "border-white/10 bg-transparent"
                             }
                           `}
                         >
@@ -459,8 +459,8 @@ export default function AIChatModal({
                               leading-relaxed
                               ${
                                 isUser
-                                  ? "italic text-black/70"
-                                  : "text-black/80"
+                                  ? "italic text-white/70"
+                                  : "text-white/80"
                               }
                             `}
                           >
@@ -485,7 +485,7 @@ export default function AIChatModal({
                                 bottom-2
                                 right-2
                                 p-1.5
-                                text-black/25
+                                text-white/25
                                 opacity-0
                                 transition-all
                                 group-hover:opacity-100
@@ -509,7 +509,7 @@ export default function AIChatModal({
                             text-[7px]
                             uppercase
                             tracking-[0.15em]
-                            text-black/25
+                            text-white/25
                             ${
                               isUser
                                 ? "text-right"
@@ -547,7 +547,7 @@ export default function AIChatModal({
                       className="h-1.5 w-1.5 bg-[#e53935]"
                     />
 
-                    <span className="font-serif text-xs italic text-black/35">
+                    <span className="font-serif text-xs italic text-white/35">
                       Thinking...
                     </span>
                   </motion.div>
@@ -564,8 +564,8 @@ export default function AIChatModal({
               className="
                 shrink-0
                 border-t
-                border-black/10
-                bg-white/25
+                border-white/10
+                bg-black/25
                 p-4
                 sm:p-5
               "
@@ -575,8 +575,8 @@ export default function AIChatModal({
                   flex
                   items-center
                   border
-                  border-black/10
-                  bg-[#f5f3ee]
+                  border-white/10
+                  bg-[#000000]
                   px-3
                   py-2
                   transition-colors
@@ -598,9 +598,9 @@ export default function AIChatModal({
                     font-serif
                     text-sm
                     italic
-                    text-black
+                    text-white
                     outline-none
-                    placeholder:text-black/25
+                    placeholder:text-white/25
                   "
                 />
 
@@ -623,7 +623,7 @@ export default function AIChatModal({
                     items-center
                     justify-center
                     bg-[#e53935]
-                    text-white
+                    text-black
                     transition-opacity
                     disabled:cursor-not-allowed
                     disabled:opacity-25
@@ -637,11 +637,11 @@ export default function AIChatModal({
               </div>
 
               <div className="mt-2 flex items-center justify-between px-1">
-                <span className="font-mono text-[7px] uppercase tracking-[0.15em] text-black/25">
+                <span className="font-mono text-[7px] uppercase tracking-[0.15em] text-white/25">
                   AI assistant
                 </span>
 
-                <span className="font-mono text-[7px] uppercase tracking-[0.15em] text-black/20">
+                <span className="font-mono text-[7px] uppercase tracking-[0.15em] text-white/20">
                   Enter ↵
                 </span>
               </div>

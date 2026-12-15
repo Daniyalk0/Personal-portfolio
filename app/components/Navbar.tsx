@@ -74,7 +74,7 @@ const NavLink = ({
         transition={{ ease: [0.19, 1, 0.22, 1], duration: 0.6 }}
         className={`text-[13px] uppercase tracking-[0.15em] font-medium transition-colors duration-300 ${
           scrolled
-            ? "text-[#212121]  hover:text-black"
+            ? "text-[#ff0000]  hover:text-red-100"
             : isActive
               ? "text-[hsl(0,100%,96%)]"
               : "text-[#ffc2c2] group-hover:text-[hsl(0,100%,96%)] "
@@ -134,7 +134,7 @@ export default function EditorialNavbar() {
         <header
           className={`relative w-full pointer-events-auto border-b transition-all duration-300 ease-in-out ${
             scrolled
-              ? "py-4 bg-[#f9f5ef] dark:bg-[#12100e]  backdrop-blur-sm border-neutral-200 dark:border-neutral-800"
+              ? "py-4 bg-[#22020200] dark:bg-[#12100e]  backdrop-blur-md border-red-600 dark:border-neutral-800"
               : "py-8 bg-transparent border-transparent"
           }`}
         >
@@ -153,9 +153,9 @@ export default function EditorialNavbar() {
                     "Full-Stack Developer",
                     "Software Engineer",
                     "Frontend Developer",
+                    "Backend Developer",
                   ]}
-                  className={`text-[12px] sm:text-[15px]  ml-[2px] tracking-[0.25em] ${scrolled ? "text-[#212121]" : "text-[#fedede] group-hover:text-neutral-600"} font-serif
-                    italic transition-colors duration-300`}
+                  className={`text-[12px] sm:text-[15px] uppercase  ml-[2px]  ${scrolled ? "text-[#ff0000]" : " text-zinc-100"} font-semibold transition-colors duration-300`}
                 />
               </Link>
 
@@ -178,8 +178,8 @@ export default function EditorialNavbar() {
                     href="mailto:getdaniyalkhan@gmail.com"
                     className={`group relative overflow-hidden flex items-center gap-3 rounded-full border px-4 py-2 transition-all duration-300 ease-out cursor-pointer select-none ${
                       scrolled
-                        ? "border-neutral-200 bg-neutral-100"
-                        : "border-white/20 bg-[#e53935] shadow-[8px_8px_0_rgba(0,0,0,0.15)] hover:-translate-y-1 hover:shadow-[12px_12px_0_rgba(0,0,0,0.2)]"
+                        ? "border-red-800 bg-[#ff0000]"
+                        : "border-white/20 bg-[#e50400] shadow-[8px_8px_0_rgba(0,0,0,0.15)] hover:-translate-y-1 hover:shadow-[12px_12px_0_rgba(0,0,0,0.2)]"
                     }`}
                   >
                     {/* Constant shimmer */}
@@ -193,7 +193,7 @@ export default function EditorialNavbar() {
 
                     <span
                       className={`relative text-[10px] uppercase tracking-[0.25em] font-medium transition-colors duration-300 ${
-                        scrolled ? "text-black" : "text-white"
+                        scrolled ? "text-white" : "text-white"
                       }`}
                     >
                       Available to Build
@@ -377,27 +377,27 @@ export default function EditorialNavbar() {
 
                 <div className="flex items-end justify-between gap-5">
                   {/* Availability */}
-                <a
-  href="mailto:getdaniyalkhan@gmail.com"
-  className="block cursor-pointer"
->
-  <div>
-    <div className="mb-2 flex items-center gap-2">
-      <span className="relative flex h-2 w-2">
-        <span className="absolute inset-0 animate-ping rounded-full bg-white/50" />
-        <span className="relative h-2 w-2 rounded-full bg-white" />
-      </span>
+                  <a
+                    href="mailto:getdaniyalkhan@gmail.com"
+                    className="block cursor-pointer"
+                  >
+                    <div>
+                      <div className="mb-2 flex items-center gap-2">
+                        <span className="relative flex h-2 w-2">
+                          <span className="absolute inset-0 animate-ping rounded-full bg-white/50" />
+                          <span className="relative h-2 w-2 rounded-full bg-white" />
+                        </span>
 
-      <span className="font-mono text-[8px] uppercase tracking-[0.22em] text-white/70">
-        Available to Build
-      </span>
-    </div>
+                        <span className="font-mono text-[8px] uppercase tracking-[0.22em] text-white/70">
+                          Available to Build
+                        </span>
+                      </div>
 
-    <p className="font-serif text-sm italic text-white/50">
-      Frontend / Full-stack
-    </p>
-  </div>
-</a>
+                      <p className="font-serif text-sm italic text-white/50">
+                        Frontend / Full-stack
+                      </p>
+                    </div>
+                  </a>
                 </div>
               </div>
             </div>

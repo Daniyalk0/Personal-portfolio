@@ -100,7 +100,7 @@ export default function FloatingAIButton({
             rounded-full
             border
             border-[#f8b0a8]/40
-            bg-gradient-to-r from-[#e53935] via-[#ff4545] to-[#ec6f6f]
+            bg-gradient-to-r from-[#e20400] via-[#940303] to-[#d11f1f]
             px-3
             py-2
             text-[9px]
@@ -164,7 +164,7 @@ export default function FloatingAIButton({
           rounded-full
           border
           border-white/50
-          bg-[#e53935]
+          bg-[#be0300]
           text-white
 
           shadow-[0_8px_30px_rgba(0,0,0,0.18)]

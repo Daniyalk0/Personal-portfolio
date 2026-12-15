@@ -28,19 +28,19 @@ const personSchema = {
 };
 
 export const metadata: Metadata = {
-  title: "Daniyal Khan | Full-Stack Developer",
+  title: "Daniyal Khan — Full-Stack",
   description:
-    "Daniyal is a full-stack developer specializing in Next.js, React, TypeScript, PostgreSQL, Prisma, and modern web applications.",
+    "Daniyal is a full-stack developer specializing in Next.js, React, TypeScript, PostgreSQL, Python and AI web applications.",
   openGraph: {
     title: "Daniyal Khan — Full-Stack Developer",
     description:
-      "Full-stack developer specializing in Next.js, React, TypeScript, PostgreSQL and Prisma.",
+      "Full-stack developer specializing in Next.js, TypeScript, PostgreSQL and Python",
     url: "https://daniyal-devv.vercel.app",
     siteName: "Daniyal Khan",
     type: "website",
     images: [
       {
-        url: "/og-image.png",
+        url: "/portfolio-banner.png",
         width: 1200,
         height: 630,
         alt: "Daniyal Khan — Full-Stack Developer",
@@ -52,8 +52,8 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Daniyal Khan — Full-Stack Developer",
     description:
-      "Full-stack developer specializing in Next.js, React, TypeScript, PostgreSQL and Prisma.",
-    images: ["/og-image.png"],
+      "Full-stack developer specializing in Next.js, TypeScript, PostgreSQL and Python.",
+    images: ["/portfolio-banner.png"],
   },
 };
 

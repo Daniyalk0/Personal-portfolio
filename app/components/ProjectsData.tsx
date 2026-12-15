@@ -15,8 +15,29 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     id: "01",
+    title: "ViralLens",
+    category: "AI-Powered PDF Assistant",
+    year: "2026",
+    description:
+      "A RAG-powered PDF assistant that lets users chat with documents and receive context-grounded AI answers with page-level citations, using Gemini embeddings and Groq.",
+    image: "/virallens.png",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Express.js",
+      "Supabase",
+      "pgvector",
+      "Gemini",
+      "Groq",
+    ],
+    liveUrl: "https://virallens-eight.vercel.app",
+    githubUrl: "#",
+  },
+  {
+    id: "02",
     title: "Tailr",
-    subtitle:"mvp",
+    subtitle: "mvp",
     category: "AI Resume Customizer",
     year: "2026",
     description:
@@ -34,7 +55,7 @@ export const PROJECTS: Project[] = [
     githubUrl: "#",
   },
   {
-    id: "02",
+    id: "03",
     title: "Greenova",
     category: "Full-Stack E-Commerce",
     year: "2026",
@@ -50,16 +71,5 @@ export const PROJECTS: Project[] = [
     ],
     liveUrl: "https://greenova-pi.vercel.app",
     githubUrl: "#",
-  },
-  {
-    id: "03",
-    title: "Sprintflow",
-    category: "Productivity Dashboard",
-    year: "2026",
-    description:
-      "A sprint management dashboard with authentication, Kanban workflows, drag-and-drop task management, analytics, notifications, and persistent state.",
-    technologies: ["React", "TypeScript", "Zustand", "TanStack Query"],
-    image: "/sprintflow.png",
-    liveUrl: "https://sprintfloww.vercel.app/",
   },
 ];
