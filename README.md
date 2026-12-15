@@ -2,7 +2,6 @@
 
 ![Portfolio hero section preview](./public/portfolio-banner.png)
 
-> Replace the image above with a screenshot of the portfolio hero section.
 
 An editorial, responsive portfolio for Daniyal Khan, a full-stack developer focused on thoughtful interfaces and reliable digital products.
 
