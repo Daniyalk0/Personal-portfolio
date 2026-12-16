@@ -147,7 +147,7 @@ const contentY = useTransform(
                   ease: [0.22, 1, 0.36, 1],
                 }}
               >
-                <p className="mb-5 max-w-xs font-serif text-lg italic leading-tight text-[#f83123] sm:text-xl">
+                <p className="mb-5 max-w-xs  text-lg italic leading-tight text-[#ffffff] sm:text-xl">
                   Have an idea, a project, or simply want to talk?
                 </p>
 

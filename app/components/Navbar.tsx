@@ -72,12 +72,12 @@ const NavLink = ({
           hover: { y: -2 },
         }}
         transition={{ ease: [0.19, 1, 0.22, 1], duration: 0.6 }}
-        className={`text-[13px] uppercase tracking-[0.15em] font-medium transition-colors duration-300 ${
+        className={`text-[13px] uppercase tracking-[0.15em] p-1 font-medium transition-colors duration-300 ${
           scrolled
             ? "text-[#ff0000]  hover:text-red-100"
             : isActive
-              ? "text-[hsl(0,100%,96%)]"
-              : "text-[#ffc2c2] group-hover:text-[hsl(0,100%,96%)] "
+              ? "text-[hsl(0,100%,96%)] bg-red-600"
+              : "text-[#ffc2c2] group-hover:text-[hsl(0,100%,96%)] bg-[#d600008b] "
         }`}
       >
         {item.label}
@@ -94,12 +94,7 @@ export default function EditorialNavbar() {
   // Editorial Scroll Transition
   useEffect(() => {
     const handleScroll = () => {
-      const footer = document.querySelector("footer");
-      const footerInView = footer
-        ? footer.getBoundingClientRect().top <= window.innerHeight * 0.65
-        : false;
-
-      setScrolled(window.scrollY > 300 && !footerInView);
+      setScrolled(window.scrollY > 300);
     };
 
     handleScroll();
@@ -204,7 +199,7 @@ export default function EditorialNavbar() {
                 {/* Mobile "INDEX" Trigger */}
                 <button
                   onClick={() => setIsOpen(true)}
-                  className={`md:hidden text-[11px] font-bold uppercase tracking-[0.2em] px-3 py-1 border border-[#d6c5a8] dark:border-[#2d261f] rounded-full transition-all ${scrolled ? "text-black" : "text-[#fedede] "}`}
+                  className={`md:hidden text-[11px] font-bold uppercase tracking-[0.2em] px-3 py-1 border border-red-500 dark:border-[#2d261f] rounded-full transition-all ${scrolled ? "text-red-600" : "text-[#fedede] "}`}
                 >
                   Index
                 </button>
@@ -226,7 +221,7 @@ export default function EditorialNavbar() {
             className="
     fixed inset-0 z-[1000]
     overflow-hidden
-    bg-[#e53935]
+    bg-[#920200]
     text-[#f9d9d8]
   "
           >

@@ -1,34 +1,15 @@
 "use client";
 
-import React, { useRef } from "react";
+import React from "react";
 import Image from "next/image";
-import {
-  motion,
-  useScroll,
-  useTransform,
-  useReducedMotion,
-} from "motion/react";
+import { motion } from "motion/react";
 import { MaskedReveal } from "@/app/components/ui/Masked-reveal";
 import { TextReveal } from "@/app/components/ui/Text-reveal";
+import SectionHeading from "./ui/SectionHeading";
 
 export default function AboutSection() {
-  const sectionRef = useRef<HTMLElement>(null);
-  const reducedMotion = useReducedMotion();
-
-  const { scrollYProgress } = useScroll({
-    target: sectionRef,
-    offset: ["start end", "end start"],
-  });
-
-  const headingY = useTransform(
-    scrollYProgress,
-    [0, 1],
-    reducedMotion ? [0, 0] : [120, -120],
-  );
-
   return (
     <section
-      ref={sectionRef}
       id="about"
       className="relative w-full overflow-hidden bg-[#000000] px-6 py-16 font-sans text-[#ffefef] md:px-10 md:py-24"
     >
@@ -50,18 +31,12 @@ export default function AboutSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12">
           {/* Heading */}
           <div className="relative border-b border-white/15 pb-12 lg:col-span-5 lg:border-b-0 lg:border-r lg:pb-0 lg:pr-10">
-            <motion.div style={{ y: headingY }}>
+            <motion.div>
               <p className="mb-8 text-[10px] font-mono uppercase tracking-[0.2em] text-[#e53935]">
                 A little about myself
               </p>
 
-              <MaskedReveal delay={0.2} duration={1.2} direction="up">
-                <h2 className="text-[clamp(4.5rem,10vw,10rem)] font-semibold uppercase leading-[0.78] tracking-[-0.075em]">
-                  About
-                  <br />
-                  <span className="text-red-600">Me.</span>
-                </h2>
-              </MaskedReveal>
+              <SectionHeading title="About" highlight="Me." />
 
               <div className="mt-12 hidden max-w-xs lg:block">
                 <TextReveal
@@ -80,7 +55,7 @@ export default function AboutSection() {
             <div className="grid grid-cols-1 gap-10 py-10 md:grid-cols-[1fr_220px] md:gap-12 md:py-0">
               <div className="flex flex-col justify-between">
                 <MaskedReveal delay={0.35} duration={1.2} direction="up">
-                  <p className="max-w-xl font-serif text-2xl italic leading-tight text-[#ffefef] sm:text-3xl md:text-4xl">
+                  <p className="max-w-xl text-2xl italic leading-tight text-[#ffefef] sm:text-3xl md:text-4xl">
                     I build digital experiences that balance thoughtful design
                     with meaningful functionality.
                   </p>

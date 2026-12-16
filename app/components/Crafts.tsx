@@ -3,6 +3,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
+import SectionHeading from "./ui/SectionHeading";
 
 const techGroups = [
   {
@@ -36,7 +37,7 @@ export default function TechStack() {
 
   return (
     <section
-      id="tech-stack"
+      id="skills"
       className="relative overflow-hidden bg-black px-6 pt-16 pb-2 text-[#ffefef] md:px-10"
     >
       {/* Ambient glow */}
@@ -50,13 +51,7 @@ export default function TechStack() {
               03 / The toolkit
             </p>
 
-            <h2 className="text-6xl font-semibold uppercase leading-[0.85] tracking-[-0.07em] md:text-8xl">
-              My
-              <br />
-              <span className="font-serif font-normal italic text-red-600">
-                craft.
-              </span>
-            </h2>
+            <SectionHeading title="Crafts" dot="." />
           </div>
 
           <p className="max-w-xs text-sm leading-relaxed text-white/40">

@@ -51,7 +51,7 @@ export default function HeroIntro() {
             delay: 4.5,
           },
         }}
-        className="pointer-events-auto group relative flex w-fit cursor-pointer items-center gap-4 border border-white/20 bg-black/40 p-3 px-5 shadow-[8px_8px_0_rgba(0,0,0,0.15)] transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-[12px_12px_0_rgba(0,0,0,0.2)]"
+        className="pointer-events-auto group relative flex w-fit scale-[0.92] cursor-pointer items-center gap-3 border border-white/20 bg-black/40 p-2.5 px-4 shadow-[8px_8px_0_rgba(0,0,0,0.15)] transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-[12px_12px_0_rgba(0,0,0,0.2)] sm:scale-100 sm:gap-4 sm:p-3 sm:px-5"
       >
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute -left-full top-0 h-full w-full skew-x-[-20deg] bg-gradient-to-r from-transparent via-white/15 to-transparent transition-all duration-700 group-hover:left-full" />
