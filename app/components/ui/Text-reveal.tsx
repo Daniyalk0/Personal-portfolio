@@ -1,7 +1,7 @@
 "use client";
 import { motion, useInView } from "motion/react";
 import { useRef } from "react";
-import { cn } from "@/lib/utils";
+import { cn } from "@/app/utils";
 
 interface TextRevealProps {
   text: string;
@@ -12,7 +12,14 @@ interface TextRevealProps {
   spanClass?: string; // Optional class for the span wrapping each word
 }
 
-export const TextReveal = ({ text, className, delay = 0, highlight, highlightClass, spanClass }: TextRevealProps) => {
+export const TextReveal = ({
+  text,
+  className,
+  delay = 0,
+  highlight,
+  highlightClass,
+  spanClass,
+}: TextRevealProps) => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-10% 0px" });
   const words = text.split(" ");
@@ -21,10 +28,18 @@ export const TextReveal = ({ text, className, delay = 0, highlight, highlightCla
     <p ref={ref} className={cn("flex flex-wrap", className)}>
       {words.map((word, i) => {
         // Check if this word is part of the highlight string
-        const isHighlighted = highlight && highlight.includes(word.replace(/[.,/#!$%^&*;:{}=\-_`~()]/g,""));
-        
+        const isHighlighted =
+          highlight &&
+          highlight.includes(word.replace(/[.,/#!$%^&*;:{}=\-_`~()]/g, ""));
+
         return (
-          <span key={i} className={cn("relative inline-flex overflow-hidden mr-[0.25em] py-1", spanClass)}>
+          <span
+            key={i}
+            className={cn(
+              "relative inline-flex overflow-hidden mr-[0.25em] py-1",
+              spanClass,
+            )}
+          >
             <motion.span
               initial={{ y: "110%" }}
               animate={isInView ? { y: 0 } : { y: "110%" }}

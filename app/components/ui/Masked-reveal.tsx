@@ -2,7 +2,7 @@
 
 import { motion, useInView } from "motion/react";
 import { useRef } from "react";
-import { cn } from "@/lib/utils";
+import { cn } from "@/app/utils";
 
 interface MaskedRevealProps {
   children: React.ReactNode;
@@ -32,10 +32,7 @@ export const MaskedReveal = ({
   };
 
   return (
-    <div
-      ref={ref}
-      className={cn("relative overflow-hidden", className)}
-    >
+    <div ref={ref} className={cn("relative overflow-hidden", className)}>
       <motion.div
         initial={directions[direction]}
         animate={isInView ? { x: 0, y: 0 } : directions[direction]}

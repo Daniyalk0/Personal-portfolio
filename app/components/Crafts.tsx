@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import SectionHeading from "./ui/SectionHeading";
 
@@ -34,11 +34,18 @@ const techGroups = [
 
 export default function TechStack() {
   const [active, setActive] = useState(0);
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActive((prev) => (prev + 1) % techGroups.length);
+    }, 3000);
+
+    return () => clearInterval(interval);
+  }, []);
 
   return (
     <section
       id="skills"
-      className="relative overflow-hidden bg-black px-6 pt-16 pb-2 text-[#ffefef] md:px-10"
+      className="relative overflow-hidden bg-black px-4 pt-16 pb-2 text-[#ffefef] md:px-10"
     >
       {/* Ambient glow */}
       <div className="pointer-events-none absolute right-0 top-0 h-[450px] w-[450px] rounded-full bg-red-900/10 blur-[140px]" />

@@ -17,12 +17,13 @@ import SectionHeading from "./ui/SectionHeading";
 
 export default function SelectedWork() {
   return (
+    
     <section
       id="work"
       className="
         scroll-mt-10
         bg-[#000000]
-        px-6 py-24
+        px-4 py-24
         font-sans text-[#ffefef]
         md:px-10 md:py-24
       "
@@ -44,26 +45,6 @@ export default function SelectedWork() {
             </span>
           </div>
 
-          {/* <MaskedReveal
-            delay={0.4}
-            duration={1.2}
-            direction="up"
-            className="mb-8"
-          >
-            <h2
-              className="
-                text-6xl font-semibold
-                uppercase leading-[0.85]
-                tracking-[-0.06em]
-        
-                md:text-8xl
-              "
-            >
-              Selected
-              <br />
-              <span className="text-red-600">Work.</span>
-            </h2>
-          </MaskedReveal> */}
           <SectionHeading title="Selected" highlight="Works." />
 
           <TextReveal

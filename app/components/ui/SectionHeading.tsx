@@ -49,7 +49,7 @@ export default function SectionHeading({
         className="max-md:!transform-none"
       >
         <MaskedReveal delay={delay} duration={duration} direction="up">
-          <h2 className="text-[clamp(4.5rem,10vw,10rem)] font-semibold uppercase leading-[0.78] tracking-[-0.075em]">
+          <h2 className="text-[clamp(4rem,9vw,9rem)] font-semibold uppercase leading-[0.78] tracking-[-0.075em]">
             {title}
             <span className="text-red-600">{dot}</span>
             <br />

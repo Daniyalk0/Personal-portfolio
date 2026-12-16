@@ -44,7 +44,7 @@ export default function Services() {
   return (
     <section
       id="services"
-      className="relative overflow-hidden bg-[#000000] px-6 py-16 font-sans text-[#ffefef] md:px-10 md:py-24"
+      className="relative overflow-hidden bg-[#000000] px-4 py-16 font-sans text-[#ffefef] md:px-10 md:py-24"
     >
       <div className="mx-auto max-w-[1600px]">
         {/* Header */}

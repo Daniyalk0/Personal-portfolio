@@ -3,7 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import SmoothScroll from "./components/Providers/SmoothScroll";
-import Footer from "./components/Footer";
+
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -69,20 +69,18 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-screen flex flex-col">
-         <script
+        <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(personSchema),
           }}
         />
+       
+          <Navbar />
 
-        <Navbar />
-
-        <main className="flex-1">
-          <SmoothScroll>{children}</SmoothScroll>
-          {/* <IntroOverlay/> */}
-          {/* <VintageAssistant variant="mobile-persistent" /> */}
-        </main>
+          <main className="flex-1">
+            <SmoothScroll>{children}</SmoothScroll>
+          </main>
         
 
         {/* </IntroProvider> */}

@@ -11,7 +11,7 @@ export default function AboutSection() {
   return (
     <section
       id="about"
-      className="relative w-full overflow-hidden bg-[#000000] px-6 py-16 font-sans text-[#ffefef] md:px-10 md:py-24"
+      className="relative w-full overflow-hidden bg-[#000000] px-4 py-16 font-sans text-[#ffefef] md:px-10 md:py-24"
     >
       <div className="mx-auto max-w-[1600px]">
         {/* Header */}
