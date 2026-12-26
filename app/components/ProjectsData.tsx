@@ -15,12 +15,12 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     id: "01",
-    title: "ViralLens",
+    title: "ContexWe",
     category: "AI-Powered PDF Assistant",
     year: "2026",
     description:
       "A RAG-powered PDF assistant that lets users chat with documents and receive context-grounded AI answers with page-level citations, using Gemini embeddings and Groq.",
-    image: "/virallens.png",
+    image: "/contexwe.png",
     technologies: [
       "Next.js",
       "TypeScript",
@@ -31,7 +31,7 @@ export const PROJECTS: Project[] = [
       "Gemini",
       "Groq",
     ],
-    liveUrl: "https://virallens-eight.vercel.app",
+    liveUrl: "https://contexwe.vercel.app",
     githubUrl: "#",
   },
   {

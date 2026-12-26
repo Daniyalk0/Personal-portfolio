@@ -1,16 +1,16 @@
 ---
-title: ViralLens
+title: ContexWe
 description: AI-Powered PDF Assistant with RAG, Semantic Search, Document Versioning, and Page-Level Citations
 actions:
   - type: github
     label: GitHub
-    url: https://github.com/Daniyalk0/virallens
+    url: https://github.com/Daniyalk0/ContexWe
 
 ---
 
-# ViralLens
+# ContexWe
 
-ViralLens is a full-stack AI-powered PDF assistant built by Daniyal. It allows users to upload PDF documents, ask questions across selected documents, and receive AI-generated answers grounded in document content with page-level citations.
+ContexWe is a full-stack AI-powered PDF assistant built by Daniyal. It allows users to upload PDF documents, ask questions across selected documents, and receive AI-generated answers grounded in document content with page-level citations.
 
 ## Tech Stack
 
@@ -88,8 +88,8 @@ Make sure you have the following installed:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/Daniyalk0/virallens.git
-cd virallens
+git clone https://github.com/Daniyalk0/ContexWe.git
+cd ContexWe
 ```
 
 ### Install Dependencies
@@ -137,4 +137,4 @@ Backend: `http://localhost:4000`
 
 ## AI Usage
 
-See [`docs/AI_USAGE.md`](https://github.com/Daniyalk0/virallens/blob/main/docs/AI_USAGE.md) for AI tools, instructions, prompts, and examples of AI-generated mistakes identified during development.
+See [`docs/AI_USAGE.md`](https://github.com/Daniyalk0/ContexWe/blob/main/docs/AI_USAGE.md) for AI tools, instructions, prompts, and examples of AI-generated mistakes identified during development.
